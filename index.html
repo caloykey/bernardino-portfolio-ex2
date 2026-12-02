@@ -3,70 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#34191f">
-  <meta name="description" content="Juan Carlos Javier Bernardino is a Filipino violinist and computer science student at UP Los Baños. Explore his ensemble work, research, and software projects.">
-  <meta property="og:title" content="Juan Carlos Bernardino · Violin & Software">
-  <meta property="og:description" content="From the rehearsal room at UP Los Baños to a flood study of the Philippines. Music and selected work by Carlos Bernardino.">
-  <meta property="og:image" content="https://caloykey.github.io/bernardino-portfolio-ex2/assets/images/portrait.webp">
-  <title>Juan Carlos Bernardino · Violin &amp; Software</title>
+  <meta name="theme-color" content="#1d2021">
+  <meta name="description" content="Juan Carlos Javier Bernardino is a UPLB computer science student, violinist, and former photojournalist. Explore software, research, ensemble leadership, and visual media.">
+  <link rel="canonical" href="https://caloykey.github.io/bernardino-portfolio-ex2/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caloykey.github.io/bernardino-portfolio-ex2/">
+  <meta property="og:title" content="Juan Carlos Bernardino | Software, Music &amp; Media">
+  <meta property="og:description" content="From a Philippine flood study to the violin section at UP Los Baños. Selected work and a one-page professional profile.">
+  <meta property="og:image" content="https://caloykey.github.io/bernardino-portfolio-ex2/assets/images/portfolio-share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Juan Carlos Bernardino with his violin. Software, music and visual media.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/monogram.png">
+  <title>Juan Carlos Bernardino | Software, Music &amp; Media</title>
   <link rel="preload" href="assets/fonts/cormorant-roman.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="flex.css">
   <script src="portfolio.js" defer></script>
 </head>
-<body>
+<body id="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="mast" id="home">
+<header class="mast">
   <div class="wrap bar">
     <a class="identity" href="#home" aria-label="Carlos Bernardino, home"><span class="monogram" aria-hidden="true">cb</span><span>Carlos Bernardino</span></a>
     <button type="button" class="menu" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
-    <nav aria-label="Main navigation" id="main-nav"><a href="#about">Biography</a><a href="#music">Music</a><a href="#projects">Projects</a><a href="#contacts">Contact</a></nav>
+    <nav aria-label="Main navigation" id="main-nav"><a href="#projects">Selected work</a><a href="#about">Profile</a><a href="#skills">Skills</a><a href="#music">Music</a><a href="#contacts">Contact</a></nav>
   </div>
 </header>
 <main id="main">
 <section class="overture" aria-labelledby="artist-name">
-  <div class="rings" aria-hidden="true"></div>
   <div class="wrap hero">
     <div class="hero-copy">
-      <p class="eyebrow gold"><span class="rule"></span> Violinist &amp; developer</p>
-      <h1 id="artist-name">Juan Carlos<br><em>Bernardino</em></h1>
-      <p class="intro">I play violin with Harmonya and study computer science at UP Los Baños. This is where I keep the music, research, and software I work on.</p>
-      <div class="hero-actions"><a class="primary" href="#music">Explore my music</a><a class="underline" href="#projects">View my projects</a></div>
+      <p class="eyebrow gold"><span class="rule"></span> Los Baños, Philippines</p>
+      <h1 id="artist-name">Juan Carlos<br><em>Bernardino.</em></h1>
+      <p class="intro">I’m a computer science student at UP Los Baños, a violinist with Harmonya, and a former photojournalist. My work spans Philippine flood research, software people can use, and stories told on screen.</p>
+      <div class="hero-actions"><a class="primary" href="#projects">Explore selected work</a><a class="underline" href="assets/Carlos-Bernardino-Profile.pdf" download>Download profile <small>PDF</small></a></div>
     </div>
-    <figure class="hero-print">
-      <div class="print-edge"><img src="assets/images/portrait.webp" srcset="assets/images/portrait-small.webp 600w, assets/images/portrait.webp 1080w" sizes="(max-width: 740px) 78vw, 35vw" width="1080" height="1439" alt="Carlos looking down at his violin, holding it upright by the neck" fetchpriority="high"></div>
-      <figcaption><span>Juan Carlos J. Bernardino</span><span>Violin</span></figcaption>
+    <figure class="contact-sheet" aria-label="Portfolio contact sheet">
+      <div class="slide-mount"><span class="crop-mark tl" aria-hidden="true"></span><span class="crop-mark br" aria-hidden="true"></span>
+        <img id="frame-image" src="assets/images/portrait.webp" srcset="assets/images/portrait-small.webp 600w, assets/images/portrait.webp 1080w" sizes="(max-width: 740px) 89vw, 38vw" width="1080" height="1439" alt="Carlos holding his violin upright" fetchpriority="high">
+        <span class="frame-counter" aria-hidden="true">01 / 03</span>
+      </div>
+      <figcaption><span class="frame-title" aria-live="polite">Portrait with violin</span>
+        <span class="frame-controls" hidden>
+          <button type="button" data-frame="0" aria-pressed="true" aria-label="Show portrait with violin">01</button>
+          <button type="button" data-frame="1" aria-pressed="false" aria-label="Show outdoor violin practice">02</button>
+          <button type="button" data-frame="2" aria-pressed="false" aria-label="Show Philippine flood study">03</button>
+        </span>
+      </figcaption>
     </figure>
   </div>
 </section>
-<div class="program-band"><div class="wrap band"><span>Los Baños, Philippines</span><span class="staff" aria-hidden="true"></span><span>Music <i>&amp;</i> computer science</span></div></div>
-<section id="about" class="wrap biography section">
-  <div><p class="eyebrow"><span class="rule"></span> Biography</p><h2>A little about <em>Caloy.</em></h2><blockquote>“To hold what I seek, I must first let go of what I know.”</blockquote></div>
-  <div class="biocopy"><p class="lead">My full name is Juan Carlos Javier Bernardino. My friends call me Caloy.</p><p>I’m a Filipino violinist working toward a career as a soloist. Right now, I play in two very different settings: a university ensemble in Los Baños and a string orchestra that plays for church services.</p><p>At the UPLB Institute of Computer Science, I’ve built a language interpreter and studied how well we can predict flooding in the Philippines. My earlier work included a mitigation project, leading a thesis at the University of the East, and presenting research at De La Salle University.</p></div>
-</section>
-<section id="music" class="music-section">
- <div class="wrap music-layout section">
-  <figure class="field-photo"><img loading="lazy" src="assets/images/outdoors.webp" srcset="assets/images/outdoors-small.webp 560w, assets/images/outdoors.webp 900w" sizes="(max-width: 740px) 90vw, 35vw" width="900" height="1350" alt="Carlos playing the violin outdoors beside a tree"><figcaption>From my violin practice, outdoors.</figcaption></figure>
-  <div class="music-copy" id="affiliations"><p class="eyebrow"><span class="rule"></span> Music &amp; leadership</p><h2>In the <em>ensemble.</em></h2>
-    <div class="entry"><h3>Harmonya</h3><p class="role">Resident violinist · UP Los Baños</p><p>I play violin at sectionals, rehearsals, and ensemble productions. I’ve also served as Externals Subhead and now lead the Membership Committee for A.Y. 2026–2027.</p></div>
-    <div class="entry"><h3>LWBC String Orchestra</h3><p class="role">Violinist · Living Word Baptist Church</p><p>I play alongside the other strings during church services. Outside the orchestra, I also serve on the church’s finance team.</p></div>
-    <figure class="tuning"><figcaption><strong>The four open strings</strong><span>G3 · D4 · A4 · E5</span></figcaption><audio controls preload="none" aria-label="Play synthesized violin tuning pitches from G to E" src="assets/audio/open-strings.wav"></audio><p>Synthesized tuning pitches, from lowest to highest.</p></figure>
-  </div>
- </div>
-</section>
+<div class="program-band"><div class="wrap band"><a href="#projects">Software &amp; research</a><span class="staff" aria-hidden="true"></span><a href="#music">Violin</a><span class="staff" aria-hidden="true"></span><a href="#media">Visual media</a></div></div>
 <section id="projects" class="wrap section work">
   <p class="eyebrow"><span class="rule"></span> Software &amp; research</p>
   <div class="work-heading"><h2>Selected <em>projects.</em></h2><a class="text-link" href="https://github.com/caloykey">GitHub profile</a></div>
-  <article class="feature">
+  <article class="feature" id="flood-study">
     <a class="map" href="https://github.com/persimon-c/weathering-with-you/blob/main/docs/images/01_ch1_philippines_grid_map.png" aria-label="Open the original Philippine flood-study maps"><img loading="lazy" src="assets/images/flood-grid.webp" width="1300" height="794" alt="Maps of 253 Philippine grid tiles showing historical flood frequency and average elevation"></a>
     <div class="feature-copy"><p class="eyebrow">Machine learning · CMSC 170</p><h3>Weathering With You</h3><p>Can weather records tell us which parts of the Philippines flooded during a satellite pass? Our team compared six methods using Philippine Space Agency (PhilSA) flood maps from the Humanitarian Data Exchange and NASA POWER weather data.</p><p>I built the data loader, year-based split, preprocessing, and baselines. I also tested how the flood threshold changed the results, analyzed errors across storms, and built the project site.</p><div class="result"><strong>89.6%</strong><span>Balanced accuracy for the place-history baseline on 578 held-out observations from 2026. All test locations had appeared in training.</span></div><div class="links"><a href="https://persimon-c.github.io/weathering-with-you/">Project site</a><a href="https://github.com/persimon-c/weathering-with-you">Source &amp; results</a><a href="https://github.com/persimon-c/weathering-with-you/pull/34">My error analysis</a></div></div>
   </article>
   <div class="project-grid">
-    <article class="project"><div class="terminal"><div class="term-head"><span class="terminal-dot"></span> arithmetic.lol</div><pre><code><b>HAI</b>
+    <article class="project" id="interpreter"><div class="terminal"><div class="term-head"><span class="terminal-dot"></span> arithmetic.lol</div><pre><code><b>HAI</b>
   <b>VISIBLE</b> <span id="expression">SUM OF 7 AN 3</span>
 <b>KTHXBYE</b></code></pre><form id="sample" hidden><label for="operator">Operation</label><select id="operator"><option>SUM OF</option><option>DIFF OF</option><option>PRODUKT OF</option></select><button>Run sample</button></form><p class="output" aria-live="polite" id="output">Console output · 10</p></div>
       <p class="eyebrow">Programming languages · CMSC 124</p><h3>LOLCODE Interpreter</h3><p>Jose Ephraim Busayong and I built a desktop interpreter. I wrote the editor, lexer, and execution engine, worked on syntax, and connected the pieces. The browser example lets you try three of its arithmetic operations.</p><a class="text-link" href="https://github.com/caloykey/cmsc124-group4-project">Explore the Python interpreter</a>
     </article>
-    <article class="project"><a href="assets/images/church.webp" class="church-image" aria-label="Open the church homepage screenshot"><img loading="lazy" src="assets/images/church.webp" width="1325" height="710" alt="Living Word Baptist Church homepage with in-person and online service links"></a><p class="eyebrow">Community web design</p><h3>Living Word Baptist Church</h3><p>A first-time visitor can find the church in Greater Lagro or join a service online. I kept the website in one HTML file so the congregation can update it with a text editor.</p><a class="text-link" href="https://github.com/caloykey/living-word-baptist-church">Explore the church website source</a></article>
+    <article class="project" id="church"><a href="assets/images/church.webp" class="church-image" aria-label="Open the church homepage screenshot"><img loading="lazy" src="assets/images/church.webp" width="1325" height="710" alt="Living Word Baptist Church homepage with in-person and online service links"></a><p class="eyebrow">Community web design</p><h3>Living Word Baptist Church</h3><p>A first-time visitor can find the church in Greater Lagro or join a service online. I kept the website in one HTML file so the congregation can update it with a text editor.</p><a class="text-link" href="https://github.com/caloykey/living-word-baptist-church">Explore the church website source</a></article>
   </div>
   <h3 class="archive-title">More from my desk</h3>
   <div class="archive">
@@ -76,9 +79,51 @@
     <details><summary><span>Here Wigo Again</span><small>Game development</small></summary><div class="archive-body"><a href="assets/images/wigo.webp" aria-label="Open the game artwork"><img src="assets/images/wigo.webp" width="1092" height="279" loading="lazy" alt="Two cats in the gray Wigo driving past hills at sunset, drawn from the game artwork"></a><p>A story-driven game about a little gray car, four stops, and seven missing letters. I built the letter reveals and a looping driving scene with two cat passengers.</p></div></details>
     <details><summary><span>My first portfolio</span><small>Frontend development</small></summary><div class="archive-body"><a href="assets/images/portfolio-original.webp" aria-label="Open a screenshot of my original portfolio"><img loading="lazy" src="assets/images/portfolio-original.webp" width="800" height="415" alt="Original portfolio homepage with a full-screen violin portrait"></a><p>This site began as a UPLB frontend exercise. The first version already put the violin on the front page. <a href="https://github.com/caloykey/bernardino-portfolio-ex2/tree/97c2ef9ea805a4e4cb3bafadb66419dfe767a76c">See the original version</a></p></div></details>
   </div>
-  <div class="toolkit" id="skills"><p class="eyebrow">Technical toolkit</p><p>Python · NumPy · Tkinter · Dart &amp; Flutter · Firebase · HTML &amp; CSS · JavaScript · C · Java · R</p></div>
+</section>
+<section id="about" class="wrap biography section">
+  <div><p class="eyebrow"><span class="rule"></span> Professional profile</p><h2>About <em>Caloy.</em></h2><blockquote>“To hold what I seek, I must first let go of what I know.”</blockquote></div>
+  <div class="biocopy"><p class="lead">I’m Juan Carlos Javier Bernardino, a Filipino violinist and computer science student. My friends call me Caloy.</p>
+  <p>I study at the University of the Philippines Los Baños and am a member of the <strong>UPLB Computer Science Society</strong>. I enjoy the parts of a project that make the result trustworthy, whether that means testing an interpreter or checking which storms a model gets wrong.</p>
+  <p>Before UPLB, I led a thesis at the University of the East. My earlier research included a mitigation project and a presentation at De La Salle University. I also worked as a photojournalist and edited videos during senior high school.</p>
+  <p>I’m working toward a career as a solo violinist. Ensemble playing, church service, and membership work are where I put that practice to use today.</p></div>
+</section>
+<section id="music" class="music-section">
+ <div class="wrap music-layout section">
+  <figure class="field-photo"><img loading="lazy" src="assets/images/outdoors.webp" srcset="assets/images/outdoors-small.webp 560w, assets/images/outdoors.webp 900w" sizes="(max-width: 740px) 90vw, 35vw" width="900" height="1350" alt="Carlos playing the violin outdoors beside a tree"><figcaption>From my violin practice, outdoors.</figcaption></figure>
+  <div class="music-copy" id="affiliations"><p class="eyebrow"><span class="rule"></span> Music &amp; leadership</p><h2>In the <em>ensemble.</em></h2>
+    <div class="entry" id="harmonya"><h3>Harmonya</h3><p class="role">Resident violinist · UP Los Baños</p><p>I play violin at sectionals, rehearsals, and ensemble productions. I’ve also served as Externals Subhead and now lead the Membership Committee for A.Y. 2026–2027. In that role I prepared the ensemble’s probationary membership guidelines.</p></div>
+    <div class="entry"><h3>LWBC String Orchestra</h3><p class="role">Violinist · Living Word Baptist Church</p><p>I play alongside the other strings during church services. Outside the orchestra, I also serve on the church’s finance team.</p></div>
+    <figure class="tuning"><figcaption><strong>The four open strings</strong><span class="notes" aria-label="G3, D4, A4, E5"><i>G3</i><i>D4</i><i>A4</i><i>E5</i></span></figcaption><audio controls preload="none" aria-label="Play synthesized violin tuning pitches from G to E" src="assets/audio/open-strings.wav"></audio><p>Synthesized tuning pitches, from lowest to highest.</p></figure>
+  </div>
+ </div>
+</section>
+
+<section id="media" class="media-section"><div class="wrap media-layout section">
+  <div><p class="eyebrow gold"><span class="rule"></span> Visual media</p><h2>Behind the <em>frame.</em></h2>
+  <figure class="motion-study">
+    <video controls playsinline preload="none" poster="assets/images/violin-study.webp" width="720" height="404" aria-label="Silent motion study from Carlos’s violin portraits" aria-describedby="study-caption">
+      <source src="assets/video/violin-study.mp4" type="video/mp4">
+      <a href="assets/video/violin-study.mp4">Open the silent motion study</a>
+    </video>
+    <figcaption id="study-caption">A silent study made for this portfolio. A close-up of my violin opens into a portrait, then dissolves into outdoor practice.</figcaption>
+  </figure></div>
+  <div class="media-credits">
+    <article><p class="credit-type">Still image</p><h3>Photojournalism</h3><p>I worked as a photojournalist. That experience gave me practice choosing the frame that tells a story in a single image.</p></article>
+    <article><p class="credit-type">Moving image</p><h3>Video editing</h3><p>I edited videos for my church and at my previous university during senior high school. Working in sequence gave me a different decision to make: when to stay on a shot and when to cut.</p></article>
+  </div>
+</div></section>
+<section class="wrap section skills" id="skills">
+  <p class="eyebrow"><span class="rule"></span> Capabilities</p><h2>Skills <em>in practice.</em></h2>
+  <dl class="skills-list">
+    <div><dt>Software engineering</dt><dd>Python, Tkinter, tokenization, parsing, semantic analysis, integration testing, and debugging. I connected the editor and execution engine in our desktop <a href="#interpreter">LOLCODE interpreter</a>.</dd></div>
+    <div><dt>Data &amp; evaluation</dt><dd>NumPy, preprocessing, baseline design, confusion matrices, balanced accuracy, threshold sensitivity, and error analysis. I evaluated predictions across storm clusters in <a href="#flood-study">Weathering With You</a>.</dd></div>
+    <div><dt>Web &amp; mobile</dt><dd>HTML, CSS, JavaScript, responsive interfaces, Git, pull requests, and GitHub Pages. My mobile work includes Dart, Flutter, Firebase Authentication, and Firestore in <a href="https://github.com/caloykey/cmsc23-group3-project">Elbi Pantry</a>.</dd></div>
+    <div><dt>Research communication</dt><dd>Research presentation, results visualization, technical documentation, and explaining model limitations. I presented research at De La Salle University and built our <a href="https://persimon-c.github.io/weathering-with-you/">flood-study results site</a>.</dd></div>
+    <div><dt>Performance &amp; leadership</dt><dd>Violin performance, ensemble rehearsal, membership coordination, and writing organizational guidelines. I serve as <a href="#harmonya">Harmonya’s Membership Committee Head</a>.</dd></div>
+    <div><dt>Visual storytelling</dt><dd>Photojournalism, photographic composition, shot selection, sequencing, and video editing through <a href="#media">church and senior high school media work</a>.</dd></div>
+  </dl><p class="additional">Additional programming languages I’ve worked with: C, Java, and R.</p>
 </section>
 </main>
-<footer id="contacts"><div class="wrap footer-in"><div><p class="eyebrow gold"><span class="rule"></span> Contact</p><h2>Get in <em>touch.</em></h2><p>For music, ensemble work, or a software collaboration.</p><a class="email" href="mailto:jjbernardino@up.edu.ph">jjbernardino@up.edu.ph</a></div><div class="socials"><a href="https://github.com/caloykey">GitHub</a><a href="https://www.instagram.com/caloyjavier/">Instagram</a><a href="https://www.facebook.com/juancarlos.j.bernardino">Facebook</a></div></div>
+<footer id="contacts"><div class="wrap footer-in"><div><p class="eyebrow gold"><span class="rule"></span> Contact</p><h2>Get in <em>touch.</em></h2><p>For software, research, music, or media collaborations.</p><a class="email" href="mailto:jjbernardino@up.edu.ph">jjbernardino@up.edu.ph</a></div><div class="socials"><a href="assets/Carlos-Bernardino-Profile.pdf" download>One-page profile (PDF)</a><a href="https://github.com/caloykey">GitHub</a><a href="https://www.instagram.com/caloyjavier/">Instagram</a><a href="https://www.facebook.com/juancarlos.j.bernardino">Facebook</a></div></div>
 <div class="wrap colophon"><span>Juan Carlos Javier Bernardino</span><a href="#home">Back to top</a></div></footer>
 </body></html>
